@@ -1,12 +1,12 @@
- Snake Game 
+# Snake Game 
 
 A simple Snake game developed using Assembly language.
 
- About
+## About
 
 This project is a basic implementation of the classic Snake game. The player controls the snake, collects food to increase the score, and must avoid collisions.
 
-Features
+## Features
 
 * Snake movement
 * Food generation
@@ -14,14 +14,14 @@ Features
 * Collision detection
 * Game-over condition
 
- Technologies
+## Technologies
 
 * Assembly Language
 
- Project Purpose
+## Project Purpose
 
 This project was created as a practical exercise to apply programming concepts using Assembly language.
 
- Notes
+## Notes
 
 This is a learning project, and the implementation may contain some minor limitations or bugs.
